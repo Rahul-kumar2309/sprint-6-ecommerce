@@ -9,7 +9,7 @@ export default function Cart() {
       <h1>Your Cart</h1>
       {cart.length === 0 ? (
         <p>
-          Your cart is empty. <Link to="/shop">Continue shopping</Link>
+          Your cart is completely empty. <Link to="/shop">Continue shopping</Link>
         </p>
       ) : (
         <div className="products-grid">
